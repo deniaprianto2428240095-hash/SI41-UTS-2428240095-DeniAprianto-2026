@@ -1,0 +1,14 @@
+.hero {
+  background: linear-gradient(135deg, #ffe0e6 0%, #ffd4e0 100%);
+  min-height: 100vh;
+  padding: 60px 0;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  color: #333;
+}
+
+.hero p {
+  font-size: 1rem;
+}
